@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: auth-service
-          image: auth-service:latest
+          image: klntzzzzz/auth-service:latest
           imagePullPolicy: Always
           ports:
             - name: http

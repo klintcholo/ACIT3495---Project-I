@@ -14,7 +14,7 @@ spec:
     spec:
       initContainers:
         - name: wait-for-mysql
-          image: enter-data:latest
+          image: klntzzzzz/enter-data:latest
           imagePullPolicy: Always
           command:
             - python

@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: results
-          image: results:latest
+          image: klntzzzzz/results:latest
           imagePullPolicy: Always
           ports:
             - name: http

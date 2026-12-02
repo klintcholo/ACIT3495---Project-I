@@ -53,5 +53,4 @@ spec:
               mountPath: /data/db
       volumes:
         - name: mongodb-data
-          persistentVolumeClaim:
-            claimName: mongodb-data
+          emptyDir: {}
