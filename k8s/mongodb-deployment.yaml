@@ -51,6 +51,8 @@ spec:
           volumeMounts:
             - name: mongodb-data
               mountPath: /data/db
+
       volumes:
         - name: mongodb-data
-          emptyDir: {}
+          persistentVolumeClaim:
+            claimName: mongodb-pvc

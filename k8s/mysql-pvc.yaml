@@ -1,10 +1,12 @@
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
-  name: mysql-data
+  name: mysql-pvc
 spec:
-  accessModes: 
+  accessModes:
     - ReadWriteOnce
+  storageClassName: ""
+  volumeName: mysql-pv
   resources:
     requests:
       storage: 8Gi
